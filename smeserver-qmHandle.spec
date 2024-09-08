@@ -1,7 +1,7 @@
 %define name smeserver-qmHandle
 Name: %{name}
 %define version 1.4
-%define release 26
+%define release 27
 Version: %{version}
 Release: %{release}%{?dist}
 BuildArch:     noarch
@@ -16,11 +16,11 @@ Obsoletes:     e-smith-qmail-view
 Obsoletes:     e-smith-qmHandle
 Obsoletes:     smeserver-saco-qmHandle
 Provides:      smeserver-qmHandle 
-Requires:      e-smith-base  
-Requires:      e-smith-lib  
+Requires: smeserver-base  
+Requires: smeserver-lib  
 Requires:      perl  
 Requires:      smeserver-release >= 10
-BuildRequires:  e-smith-devtools
+BuildRequires: smeserver-devtools
 
 AutoReqProv: no
 
@@ -29,6 +29,9 @@ A panel for managing the Qmail queues using qmHandle
 (http://sourceforge.net/projects/qmhandle)
 
 %changelog
+* Sun Sep 08 2024 fix-e-smith-pkg.sh by Trevor Batley <trevor@batley.id.au> 1.4-27.sme
+- Fix e-smith references in smeserver-qmHandle [SME: 12732]
+
 * Sat Sep 07 2024 cvs2git.sh aka Brian Read <brianr@koozali.org> 1.4-26.sme
 - Roll up patches and move to git repo [SME: 12338]
 
