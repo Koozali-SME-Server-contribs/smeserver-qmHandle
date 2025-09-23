@@ -1,7 +1,7 @@
 %define name smeserver-qmHandle
 Name: %{name}
 %define version 1.4
-%define release 28
+%define release 29
 Version: %{version}
 Release: %{release}%{?dist}
 BuildArch:     noarch
@@ -29,7 +29,7 @@ A panel for managing the Qmail queues using qmHandle
 (http://sourceforge.net/projects/qmhandle)
 
 %changelog
-* Tue Sep 23 2025 Brian Read <brianr@koozali.org> 1.4-28.sme
+* Tue Sep 23 2025 Brian Read <brianr@koozali.org> 1.4-29.sme
 - Change $config to config in layout file(s) [SME: 13171]
 
 * Sun Sep 08 2024 fix-e-smith-pkg.sh by Trevor Batley <trevor@batley.id.au> 1.4-27.sme
