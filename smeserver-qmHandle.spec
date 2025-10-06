@@ -1,7 +1,7 @@
 %define name smeserver-qmHandle
 Name: %{name}
 %define version 1.4
-%define release 30
+%define release 31
 Version: %{version}
 Release: %{release}%{?dist}
 BuildArch:     noarch
@@ -29,6 +29,9 @@ A panel for managing the Qmail queues using qmHandle
 (http://sourceforge.net/projects/qmhandle)
 
 %changelog
+* Mon Oct 06 2025 Brian Read <brianr@koozali.org> 1.4-31.sme
+- Add UTF8 and avoid potential DB caching problems [SME: 13209]
+
 * Sat Oct 04 2025 Brian Read <brianr@koozali.org> 1.4-30.sme
 - Remove smanager-refresh from spec file [SME: 13212]
 
