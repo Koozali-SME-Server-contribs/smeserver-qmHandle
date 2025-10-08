@@ -1,7 +1,7 @@
 %define name smeserver-qmHandle
 Name: %{name}
 %define version 1.4
-%define release 31
+%define release 32
 Version: %{version}
 Release: %{release}%{?dist}
 BuildArch:     noarch
@@ -29,6 +29,9 @@ A panel for managing the Qmail queues using qmHandle
 (http://sourceforge.net/projects/qmhandle)
 
 %changelog
+* Tue Oct 07 2025 Brian Read <brianr@koozali.org> 1.4-32.sme
+- Apply change from startform to start_form and endform to end_form to CGI panels [SME: 12775-87]
+
 * Mon Oct 06 2025 Brian Read <brianr@koozali.org> 1.4-31.sme
 - Add UTF8 and avoid potential DB caching problems [SME: 13209]
 
